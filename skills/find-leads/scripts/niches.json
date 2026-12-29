@@ -1,0 +1,167 @@
+{
+ "restaurants": {
+  "label": "restaurants",
+  "customers": "diners",
+  "categories": [
+   "restaurant"
+  ]
+ },
+ "cafes": {
+  "label": "cafes",
+  "customers": "customers",
+  "categories": [
+   "cafe",
+   "coffee_shop"
+  ]
+ },
+ "bakeries": {
+  "label": "bakeries",
+  "customers": "customers",
+  "categories": [
+   "bakery"
+  ]
+ },
+ "salons": {
+  "label": "hair and beauty salons",
+  "customers": "bookings",
+  "categories": [
+   "beauty_salon",
+   "hair_salon",
+   "nail_salon",
+   "barber"
+  ]
+ },
+ "dentists": {
+  "label": "dental practices",
+  "customers": "new patients",
+  "categories": [
+   "dental_clinic"
+  ]
+ },
+ "chiropractors": {
+  "label": "chiropractors",
+  "customers": "new patients",
+  "categories": [
+   "chiropractic"
+  ]
+ },
+ "vets": {
+  "label": "vet clinics",
+  "customers": "new clients",
+  "categories": [
+   "veterinarian"
+  ]
+ },
+ "gyms": {
+  "label": "gyms and studios",
+  "customers": "new members",
+  "categories": [
+   "gym",
+   "fitness_studio",
+   "boxing_gym"
+  ]
+ },
+ "auto-repair": {
+  "label": "auto repair shops",
+  "customers": "customers",
+  "categories": [
+   "automotive_repair",
+   "auto_body_shop",
+   "auto_glass_service"
+  ]
+ },
+ "plumbers": {
+  "label": "plumbers",
+  "customers": "calls",
+  "categories": [
+   "plumbing"
+  ]
+ },
+ "electricians": {
+  "label": "electricians",
+  "customers": "calls",
+  "categories": [
+   "electrician"
+  ]
+ },
+ "hvac": {
+  "label": "heating and cooling companies",
+  "customers": "calls",
+  "categories": [
+   "hvac_service"
+  ]
+ },
+ "roofers": {
+  "label": "roofers",
+  "customers": "calls",
+  "categories": [
+   "roofing"
+  ]
+ },
+ "landscapers": {
+  "label": "landscapers",
+  "customers": "inquiries",
+  "categories": [
+   "landscaping"
+  ]
+ },
+ "lawyers": {
+  "label": "law firms",
+  "customers": "new clients",
+  "categories": [
+   "attorney_or_law_firm",
+   "patent_law"
+  ]
+ },
+ "accountants": {
+  "label": "accountants",
+  "customers": "new clients",
+  "categories": [
+   "accountant",
+   "tax_service"
+  ]
+ },
+ "real-estate": {
+  "label": "real estate agencies",
+  "customers": "inquiries",
+  "categories": [
+   "real_estate_agent"
+  ]
+ },
+ "florists": {
+  "label": "florists",
+  "customers": "orders",
+  "categories": [
+   "florist"
+  ]
+ },
+ "photographers": {
+  "label": "photographers",
+  "customers": "bookings",
+  "categories": [
+   "photography_service"
+  ]
+ },
+ "boutiques": {
+  "label": "clothing boutiques",
+  "customers": "shoppers",
+  "categories": [
+   "fashion_boutique",
+   "clothing_store"
+  ]
+ },
+ "pet-groomers": {
+  "label": "pet groomers",
+  "customers": "bookings",
+  "categories": [
+   "pet_groomer"
+  ]
+ },
+ "guesthouses": {
+  "label": "guesthouses",
+  "customers": "direct bookings",
+  "categories": [
+   "bed_and_breakfast"
+  ]
+ }
+}

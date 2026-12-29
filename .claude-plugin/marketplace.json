@@ -1,0 +1,6 @@
+{
+  "name": "sidestreet-tools",
+  "owner": {"name": "Sidestreet Tools"},
+  "description": "Tools for people who help small businesses",
+  "plugins": [{"name": "shopfront-scout", "source": "./", "description": "Finds local small businesses with website problems and drafts a specific pitch for each"}]
+}

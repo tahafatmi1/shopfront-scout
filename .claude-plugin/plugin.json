@@ -1,0 +1,9 @@
+{
+  "name": "shopfront-scout",
+  "displayName": "Shopfront Scout",
+  "version": "0.1.0",
+  "description": "Finds local small businesses whose websites have a clear problem, checks each site in a browser, and drafts a specific pitch for web design, SEO or marketing services. Never sends anything.",
+  "author": {"name": "Sidestreet Tools"},
+  "license": "MIT",
+  "keywords": ["website audit", "small business", "web design", "seo", "agency", "sales"]
+}
